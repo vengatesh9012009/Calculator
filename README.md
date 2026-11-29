@@ -17,6 +17,8 @@ Provide a clear button to reset the calculator.
 Test the calculator with different arithmetic operations.
 PROGRAM
 OUTPUT
+<img width="1466" height="905" alt="Screenshot 2026-11-28 221436" src="https://github.com/user-attachments/assets/ed296558-d6b9-480f-b092-866749743695" />
+
 RESULT
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
